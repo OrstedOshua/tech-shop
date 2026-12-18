@@ -1,12 +1,12 @@
 import { Link } from 'react-router-dom'
 import { useCart } from '../context/CartContext'
 import CartItem from '../components/CartItem/CartItem'
-import { discountPercent, discountThreshold, formatPrice, vatPercent } from '../utils/calculations'
-import styles from './CartPage.module.css'
+import OrderSummary from '../components/OrderSummary'
+import styles from './Order.module.css'
 import shared from './Pages.module.css'
 
 export default function CartPage() {
-  const { items, totals, clearCart } = useCart()
+  const { items, clearCart } = useCart()
 
   if (!items.length) {
     return (
@@ -30,26 +30,9 @@ export default function CartPage() {
             <button type="button" onClick={clearCart}>Очистить корзину</button>
           </div>
         </section>
-        <aside className={styles.summary} aria-label="Расчёт стоимости">
-          <h2>Ваш заказ</h2>
-          <div className={styles.row}>
-            <span>Товары ({totals.count})</span>
-            <span>{formatPrice(totals.subtotal)}</span>
-          </div>
-          <div className={styles.row}>
-            <span>Скидка {discountPercent}% от {formatPrice(discountThreshold)}</span>
-            <span>{totals.discount > 0 && '−'}{formatPrice(totals.discount)}</span>
-          </div>
-          <div className={styles.total} aria-live="polite">
-            <span>Итого</span>
-            <span>{formatPrice(totals.total)}</span>
-          </div>
-          <div className={styles.tax}>
-            <span>В том числе НДС {vatPercent}%</span>
-            <span>{formatPrice(totals.vat)}</span>
-          </div>
+        <OrderSummary>
           <Link className="primary" to="/checkout">Перейти к оформлению</Link>
-        </aside>
+        </OrderSummary>
       </div>
     </>
   )

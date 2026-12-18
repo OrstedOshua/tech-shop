@@ -1,4 +1,5 @@
 .cart {
+  width: 100%;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(340px, 33%);
   align-items: start;
@@ -7,7 +8,7 @@
   font-variant-numeric: tabular-nums;
 }
 
-.cart section {
+.cart > section {
   border-top: 1px solid var(--line);
 }
 
