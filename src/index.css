@@ -30,7 +30,16 @@ a {
   text-decoration: none;
 }
 
-a:focus-visible {
+input, select, button {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 4px;
 }

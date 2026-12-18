@@ -1,0 +1,128 @@
+.item {
+  flex: 0 0 calc(50% - 10px);
+  min-width: 0;
+  border-radius: var(--radius);
+}
+
+.keyboard {
+  background: #e8e7ff;
+}
+
+.mouse {
+  background: #dcf3ea;
+}
+
+.headset {
+  background: #ffeadb;
+}
+
+.pad {
+  background: #e0efff;
+}
+
+.card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: clamp(216px, 20vw, 270px);
+  height: 100%;
+  padding: clamp(22px, 2.5vw, 34px);
+  border-radius: inherit;
+  overflow: hidden;
+}
+
+.category {
+  color: #555765;
+  font-size: 15px;
+}
+
+.card h2 {
+  margin-block: 4px 8px;
+  font-size: clamp(20px, 1.9vw, 26px);
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  max-width: 53%;
+  text-wrap: balance;
+}
+
+.card p {
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.card img {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: 52%;
+  transform: translateY(-50%) rotate(-24deg);
+  filter: drop-shadow(0 14px 10px rgb(23 24 48 / 14%));
+}
+
+.mouse img {
+  transform: translateY(-45%) rotate(-22deg);
+  width: 48%;
+}
+
+.headset img {
+  transform: translateY(-50%) rotate(12deg);
+  width: 58%;
+  right: -3%;
+}
+
+.pad img {
+  transform: translateY(-42%);
+  width: 44%;
+  right: 4%;
+}
+
+.card img[src="/placeholder.svg"] {
+  transform: translateY(-50%);
+  width: 46%;
+  right: 2%;
+  filter: none;
+}
+
+.unavailable {
+  color: #983019;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.arrow {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  aspect-ratio: 1;
+  margin-top: auto;
+  border-radius: 50%;
+  background: white;
+  font: 24px/1 'Segoe UI Symbol', sans-serif;
+}
+
+.card:hover .arrow, .card:focus-visible .arrow {
+  background: var(--accent);
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .card h2 {
+    max-width: 50%;
+  }
+
+  .category {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 720px) {
+  .item {
+    flex-basis: 100%;
+  }
+
+  .card {
+    min-height: clamp(208px, 43vw, 260px);
+  }
+}

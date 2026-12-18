@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "category": "keyboard",
+    "title": "Logitech PRO X TKL",
+    "price": 14990,
+    "inStock": true,
+    "rating": 4.8,
+    "image": "/products/keyboard.png",
+    "description": "Беспроводная механическая клавиатура без цифрового блока. Компактный корпус оставляет больше места для движений мыши."
+  },
+  {
+    "id": "2",
+    "category": "mouse",
+    "title": "Logitech Superlight 2",
+    "price": 11990,
+    "inStock": true,
+    "rating": 4.9,
+    "image": "/products/mouse.png",
+    "description": "Лёгкая беспроводная мышь с двумя боковыми кнопками. Подойдёт для игр, где важны быстрые движения и точное наведение."
+  },
+  {
+    "id": "3",
+    "category": "headset",
+    "title": "Logitech PRO X 2",
+    "price": 18990,
+    "inStock": true,
+    "rating": 4.8,
+    "image": "/products/audio.png",
+    "description": "Полноразмерные наушники с мягкими амбушюрами и съёмным микрофоном. Поддерживают беспроводное и проводное подключение."
+  },
+  {
+    "id": "4",
+    "category": "pad",
+    "title": "Logitech G640",
+    "price": 2990,
+    "inStock": true,
+    "rating": 4.7,
+    "image": "/products/pad.png",
+    "description": "Большой тканевый коврик с резиновым основанием. На нём удобно играть с низкой чувствительностью мыши."
+  },
+  {
+    "id": "5",
+    "category": "mouse",
+    "title": "Logitech G305",
+    "price": 3990,
+    "inStock": true,
+    "rating": 4.6,
+    "image": "/products/g305.png",
+    "description": "Компактная беспроводная мышь сиреневого цвета. Работает от одной батарейки AA, приёмник можно убрать под крышку корпуса."
+  },
+  {
+    "id": "6",
+    "category": "keyboard",
+    "title": "Logitech G915 X TKL",
+    "price": 19990,
+    "inStock": false,
+    "rating": 4.8,
+    "image": "/products/g915.png",
+    "description": "Белая низкопрофильная клавиатура с подсветкой и отдельным колёсиком громкости. Подключается по радиоканалу, Bluetooth или USB."
+  },
+  {
+    "id": "7",
+    "category": "pad",
+    "title": "Logitech G240",
+    "price": 1490,
+    "inStock": true,
+    "rating": 4.5,
+    "image": "/products/g240.png",
+    "description": "Тонкий тканевый коврик для небольшого стола. Гибкую основу можно свернуть в рулон для поездки. Мышь продаётся отдельно."
+  },
+  {
+    "id": "8",
+    "category": "headset",
+    "title": "Logitech G435",
+    "price": 5990,
+    "inStock": true,
+    "rating": 4.5,
+    "image": "/products/g435.png",
+    "description": "Лёгкие беспроводные наушники со встроенными микрофонами. Подключаются к компьютеру через USB-приёмник, к телефону через Bluetooth."
+  },
+  {
+    "id": "9",
+    "category": "keyboard",
+    "title": "Logitech G413 SE",
+    "price": 6490,
+    "inStock": true,
+    "rating": 4.6,
+    "image": "/products/g413.png",
+    "description": "Полноразмерная проводная клавиатура с тактильными переключателями, цифровым блоком и белой подсветкой."
+  },
+  {
+    "id": "10",
+    "category": "mouse",
+    "title": "Logitech G502 X",
+    "price": 6990,
+    "inStock": false,
+    "rating": 4.7,
+    "image": "/products/g502.png",
+    "description": "Проводная мышь для правой руки с упором для большого пальца. Боковые кнопки можно настроить под команды в играх и приложениях."
+  },
+  {
+    "id": "11",
+    "category": "headset",
+    "title": "Logitech G733",
+    "price": 10990,
+    "inStock": false,
+    "rating": 4.7,
+    "image": "/products/g733.png",
+    "description": "Белая беспроводная гарнитура с эластичным оголовьем, цветной подсветкой и съёмным микрофоном."
+  },
+  {
+    "id": "12",
+    "category": "pad",
+    "title": "Logitech G840",
+    "price": 4490,
+    "inStock": true,
+    "rating": 4.8,
+    "image": "/products/g840.png",
+    "description": "Широкий коврик на резиновой основе. На тканевой поверхности помещаются и клавиатура, и мышь."
+  }
+]

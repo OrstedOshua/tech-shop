@@ -1,0 +1,18 @@
+.status {
+  margin-block: 48px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.status button {
+  margin-top: 12px;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 10px;
+  background: var(--accent);
+  color: white;
+}
+
+.status button:hover {
+  background: #2438d4;
+}
