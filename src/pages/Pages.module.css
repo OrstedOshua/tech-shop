@@ -1,0 +1,52 @@
+.message {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: 6%;
+  margin-top: 20px;
+}
+
+.product img {
+  width: 45%;
+  background: #f3f4f8;
+  border-radius: var(--radius);
+}
+
+.product h1 {
+  margin-block: 8px 20px;
+}
+
+.price {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .product {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .product img {
+    width: 100%;
+  }
+}
