@@ -61,7 +61,16 @@
   border-color: currentColor;
 }
 
-@media (max-width: 360px) {
+.count {
+  background: var(--accent);
+  color: white;
+  padding-inline: 6px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 21px;
+}
+
+@media (max-width: 410px) {
   .nav svg {
     display: none;
   }

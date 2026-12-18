@@ -1,6 +1,7 @@
 import { Link, useLocation } from 'react-router-dom'
 import { categories } from '../../data/categories'
 import ProductImage from '../ProductImage'
+import AddToCart from '../AddToCart'
 import styles from './ProductCard.module.css'
 
 export default function ProductCard({ product }) {
@@ -17,8 +18,9 @@ export default function ProductCard({ product }) {
         <p>{product.price.toLocaleString('ru-RU')} ₽</p>
         {!product.inStock && <span className={styles.unavailable}>Нет в наличии</span>}
         <ProductImage src={product.image} alt="" />
-        <span className={styles.arrow} aria-hidden="true">↗</span>
+        {!product.inStock && <span className={styles.arrow} aria-hidden="true">↗</span>}
       </Link>
+      <AddToCart product={product} />
     </article>
   )
 }

@@ -1,7 +1,24 @@
 .item {
+  position: relative;
+  --inset: clamp(22px, 2.5vw, 34px);
   flex: 0 0 calc(50% - 10px);
   min-width: 0;
   border-radius: var(--radius);
+}
+
+.item button {
+  position: absolute;
+  bottom: var(--inset);
+  left: var(--inset);
+  font-size: 14px;
+  padding-inline: 14px;
+  color: var(--ink);
+  background: white;
+}
+
+.item button:hover {
+  color: white;
+  background: var(--accent);
 }
 
 .keyboard {
@@ -27,7 +44,7 @@
   align-items: flex-start;
   min-height: clamp(216px, 20vw, 270px);
   height: 100%;
-  padding: clamp(22px, 2.5vw, 34px);
+  padding: var(--inset);
   border-radius: inherit;
   overflow: hidden;
 }
@@ -49,6 +66,10 @@
 .card p {
   font-size: 19px;
   font-weight: 600;
+}
+
+.item:has(button) .card p {
+  margin-bottom: 54px;
 }
 
 .card img {

@@ -39,6 +39,24 @@ button {
   cursor: pointer;
 }
 
+.primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 18px;
+  padding: 10px 18px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.primary:hover {
+  background: #2438d4;
+}
+
 :focus-visible {
   outline: 3px solid var(--accent);
   outline-offset: 4px;

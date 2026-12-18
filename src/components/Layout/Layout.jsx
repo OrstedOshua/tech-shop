@@ -1,8 +1,10 @@
 import { Link, NavLink, Outlet, useMatch } from 'react-router-dom'
 import styles from './Layout.module.css'
+import { useCart } from '../../context/CartContext'
 
 export default function Layout() {
   const productMatch = useMatch('/product/:id')
+  const { totals } = useCart()
 
   return (
     <div className={styles.layout}>
@@ -28,6 +30,7 @@ export default function Layout() {
               <circle cx="18" cy="20" r="1" />
             </svg>
             Корзина
+            {totals.count > 0 && <span className={styles.count}>{totals.count}</span>}
           </NavLink>
           <NavLink to="/checkout">
             <svg viewBox="0 0 24 24" aria-hidden="true">

@@ -1,6 +1,7 @@
 import { useLocation, useNavigate, useParams } from 'react-router-dom'
 import { getProduct } from '../api/products'
 import ProductImage from '../components/ProductImage'
+import AddToCart from '../components/AddToCart'
 import RequestStatus from '../components/RequestStatus'
 import { categories } from '../data/categories'
 import { useProductRequest } from '../hooks/useProductRequest'
@@ -33,6 +34,7 @@ export default function ProductPage() {
           <p>{product.description}</p>
           <p className={styles.price}>{product.price.toLocaleString('ru-RU')} ₽</p>
           <p>{product.inStock ? 'В наличии' : 'Нет в наличии'}</p>
+          <AddToCart product={product} />
         </div>
       </article>
     </>
